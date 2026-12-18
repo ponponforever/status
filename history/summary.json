@@ -4,16 +4,16 @@
     "url": "https://ponponforever.net/sf",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "ponpon-forever",
-    "status": "down",
-    "uptime": "95.59%",
-    "uptimeDay": "92.54%",
-    "uptimeWeek": "92.80%",
-    "uptimeMonth": "98.34%",
-    "uptimeYear": "91.54%",
+    "status": "up",
+    "uptime": "95.56%",
+    "uptimeDay": "74.30%",
+    "uptimeWeek": "90.19%",
+    "uptimeMonth": "97.74%",
+    "uptimeYear": "91.49%",
     "time": 439,
-    "timeDay": 312,
-    "timeWeek": 340,
-    "timeMonth": 394,
+    "timeDay": 406,
+    "timeWeek": 358,
+    "timeMonth": 398,
     "timeYear": 444,
     "dailyMinutesDown": {
       "2026-08-08": 715,
@@ -88,7 +88,7 @@
       "2026-11-14": 263,
       "2026-12-13": 595,
       "2026-12-12": 24,
-      "2026-12-18": 107
+      "2026-12-18": 370
     }
   },
   {
@@ -96,16 +96,16 @@
     "url": "https://ponponforever.net/qmo",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "qmo",
-    "status": "down",
-    "uptime": "98.16%",
-    "uptimeDay": "92.87%",
-    "uptimeWeek": "92.89%",
-    "uptimeMonth": "98.36%",
-    "uptimeYear": "96.47%",
+    "status": "up",
+    "uptime": "98.14%",
+    "uptimeDay": "74.64%",
+    "uptimeWeek": "90.29%",
+    "uptimeMonth": "97.77%",
+    "uptimeYear": "96.42%",
     "time": 236,
-    "timeDay": 322,
-    "timeWeek": 278,
-    "timeMonth": 312,
+    "timeDay": 331,
+    "timeWeek": 285,
+    "timeMonth": 313,
     "timeYear": 246,
     "dailyMinutesDown": {
       "2026-08-08": 695,
@@ -162,7 +162,7 @@
       "2026-11-14": 258,
       "2026-12-13": 595,
       "2026-12-12": 19,
-      "2026-12-18": 103
+      "2026-12-18": 365
     }
   },
   {
@@ -170,17 +170,17 @@
     "url": "https://ponponforever.net/cestlavie",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "ponpon-diary",
-    "status": "down",
-    "uptime": "97.94%",
-    "uptimeDay": "93.20%",
-    "uptimeWeek": "92.99%",
-    "uptimeMonth": "98.39%",
-    "uptimeYear": "96.04%",
-    "time": 879,
-    "timeDay": 1661,
-    "timeWeek": 1387,
-    "timeMonth": 1627,
-    "timeYear": 906,
+    "status": "up",
+    "uptime": "97.91%",
+    "uptimeDay": "74.97%",
+    "uptimeWeek": "90.38%",
+    "uptimeMonth": "97.79%",
+    "uptimeYear": "95.99%",
+    "time": 880,
+    "timeDay": 1708,
+    "timeWeek": 1428,
+    "timeMonth": 1631,
+    "timeYear": 907,
     "dailyMinutesDown": {
       "2026-08-08": 678,
       "2026-08-07": 53,
@@ -236,7 +236,7 @@
       "2026-11-14": 253,
       "2026-12-13": 595,
       "2026-12-12": 14,
-      "2026-12-18": 98
+      "2026-12-18": 360
     }
   },
   {
@@ -244,15 +244,15 @@
     "url": "https://ponponforever.net/yoniagu",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "yonia-in-wonder-world",
-    "status": "down",
-    "uptime": "98.28%",
-    "uptimeDay": "93.53%",
-    "uptimeWeek": "93.08%",
-    "uptimeMonth": "98.41%",
-    "uptimeYear": "96.70%",
+    "status": "up",
+    "uptime": "98.25%",
+    "uptimeDay": "75.30%",
+    "uptimeWeek": "90.48%",
+    "uptimeMonth": "97.81%",
+    "uptimeYear": "96.65%",
     "time": 259,
-    "timeDay": 304,
-    "timeWeek": 327,
+    "timeDay": 335,
+    "timeWeek": 332,
     "timeMonth": 370,
     "timeYear": 272,
     "dailyMinutesDown": {
@@ -310,7 +310,7 @@
       "2026-11-14": 249,
       "2026-12-13": 595,
       "2026-12-12": 9,
-      "2026-12-18": 93
+      "2026-12-18": 356
     }
   },
   {
@@ -318,16 +318,16 @@
     "url": "https://ponponforever.net/miao",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "signature-combo-cafe",
-    "status": "down",
-    "uptime": "98.33%",
-    "uptimeDay": "93.86%",
-    "uptimeWeek": "93.18%",
-    "uptimeMonth": "98.43%",
-    "uptimeYear": "96.81%",
+    "status": "up",
+    "uptime": "98.31%",
+    "uptimeDay": "75.64%",
+    "uptimeWeek": "90.58%",
+    "uptimeMonth": "97.83%",
+    "uptimeYear": "96.76%",
     "time": 284,
-    "timeDay": 266,
-    "timeWeek": 273,
-    "timeMonth": 305,
+    "timeDay": 312,
+    "timeWeek": 283,
+    "timeMonth": 307,
     "timeYear": 297,
     "dailyMinutesDown": {
       "2026-08-08": 588,
@@ -383,7 +383,7 @@
       "2026-11-14": 244,
       "2026-12-13": 595,
       "2026-12-12": 4,
-      "2026-12-18": 88
+      "2026-12-18": 351
     }
   },
   {
@@ -391,16 +391,16 @@
     "url": "https://ponponforever.net/walking",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "walking",
-    "status": "down",
-    "uptime": "98.21%",
-    "uptimeDay": "94.19%",
-    "uptimeWeek": "93.27%",
-    "uptimeMonth": "98.45%",
-    "uptimeYear": "96.57%",
+    "status": "up",
+    "uptime": "98.19%",
+    "uptimeDay": "75.97%",
+    "uptimeWeek": "90.67%",
+    "uptimeMonth": "97.85%",
+    "uptimeYear": "96.52%",
     "time": 260,
-    "timeDay": 316,
-    "timeWeek": 268,
-    "timeMonth": 300,
+    "timeDay": 343,
+    "timeWeek": 279,
+    "timeMonth": 302,
     "timeYear": 273,
     "dailyMinutesDown": {
       "2026-08-07": 89,
@@ -456,7 +456,7 @@
       "2026-10-23": 258,
       "2026-11-14": 239,
       "2026-12-13": 594,
-      "2026-12-18": 84
+      "2026-12-18": 346
     }
   },
   {
@@ -464,16 +464,16 @@
     "url": "https://ponponforever.net/sandymonblog",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "sandymon-painting",
-    "status": "down",
-    "uptime": "98.43%",
-    "uptimeDay": "94.51%",
-    "uptimeWeek": "93.37%",
-    "uptimeMonth": "98.47%",
-    "uptimeYear": "96.99%",
+    "status": "up",
+    "uptime": "98.40%",
+    "uptimeDay": "76.31%",
+    "uptimeWeek": "90.77%",
+    "uptimeMonth": "97.88%",
+    "uptimeYear": "96.94%",
     "time": 235,
-    "timeDay": 246,
-    "timeWeek": 249,
-    "timeMonth": 281,
+    "timeDay": 307,
+    "timeWeek": 263,
+    "timeMonth": 284,
     "timeYear": 246,
     "dailyMinutesDown": {
       "2026-08-08": 600,
@@ -529,7 +529,7 @@
       "2026-10-23": 253,
       "2026-11-14": 234,
       "2026-12-13": 589,
-      "2026-12-18": 79
+      "2026-12-18": 341
     }
   },
   {
@@ -537,16 +537,16 @@
     "url": "https://ponponforever.net/sandymom",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "sandymon-blog",
-    "status": "down",
-    "uptime": "98.20%",
-    "uptimeDay": "94.84%",
-    "uptimeWeek": "93.46%",
-    "uptimeMonth": "98.50%",
-    "uptimeYear": "96.55%",
+    "status": "up",
+    "uptime": "98.18%",
+    "uptimeDay": "76.65%",
+    "uptimeWeek": "90.86%",
+    "uptimeMonth": "97.90%",
+    "uptimeYear": "96.50%",
     "time": 221,
-    "timeDay": 267,
-    "timeWeek": 224,
-    "timeMonth": 277,
+    "timeDay": 303,
+    "timeWeek": 237,
+    "timeMonth": 279,
     "timeYear": 232,
     "dailyMinutesDown": {
       "2026-08-08": 581,
@@ -600,7 +600,7 @@
       "2026-10-23": 248,
       "2026-11-14": 229,
       "2026-12-13": 585,
-      "2026-12-18": 74
+      "2026-12-18": 336
     }
   },
   {
@@ -608,15 +608,15 @@
     "url": "https://ponponforever.net/boringer2",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "boringer2",
-    "status": "down",
-    "uptime": "98.17%",
-    "uptimeDay": "95.17%",
-    "uptimeWeek": "93.56%",
-    "uptimeMonth": "98.52%",
-    "uptimeYear": "96.48%",
+    "status": "up",
+    "uptime": "98.14%",
+    "uptimeDay": "76.98%",
+    "uptimeWeek": "90.96%",
+    "uptimeMonth": "97.92%",
+    "uptimeYear": "96.43%",
     "time": 493,
-    "timeDay": 1021,
-    "timeWeek": 587,
+    "timeDay": 862,
+    "timeWeek": 600,
     "timeMonth": 685,
     "timeYear": 511,
     "dailyMinutesDown": {
@@ -671,7 +671,7 @@
       "2026-10-23": 243,
       "2026-11-14": 224,
       "2026-12-13": 580,
-      "2026-12-18": 70
+      "2026-12-18": 331
     }
   },
   {
@@ -679,16 +679,16 @@
     "url": "https://ponponforever.net/benny",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "boringer-see-world",
-    "status": "down",
-    "uptime": "98.23%",
-    "uptimeDay": "95.50%",
-    "uptimeWeek": "93.65%",
-    "uptimeMonth": "98.54%",
-    "uptimeYear": "96.60%",
-    "time": 216,
-    "timeDay": 271,
-    "timeWeek": 228,
-    "timeMonth": 282,
+    "status": "up",
+    "uptime": "98.20%",
+    "uptimeDay": "77.32%",
+    "uptimeWeek": "91.06%",
+    "uptimeMonth": "97.94%",
+    "uptimeYear": "96.55%",
+    "time": 217,
+    "timeDay": 311,
+    "timeWeek": 242,
+    "timeMonth": 284,
     "timeYear": 227,
     "dailyMinutesDown": {
       "2026-08-07": 70,
@@ -742,7 +742,7 @@
       "2026-10-23": 238,
       "2026-11-14": 220,
       "2026-12-13": 575,
-      "2026-12-18": 65
+      "2026-12-18": 327
     }
   },
   {
@@ -750,16 +750,16 @@
     "url": "https://ponponforever.net/boringerlog",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "boringer-log",
-    "status": "down",
-    "uptime": "98.50%",
-    "uptimeDay": "95.83%",
-    "uptimeWeek": "93.75%",
-    "uptimeMonth": "98.56%",
-    "uptimeYear": "97.12%",
+    "status": "up",
+    "uptime": "98.48%",
+    "uptimeDay": "77.65%",
+    "uptimeWeek": "91.15%",
+    "uptimeMonth": "97.96%",
+    "uptimeYear": "97.07%",
     "time": 335,
-    "timeDay": 200,
-    "timeWeek": 261,
-    "timeMonth": 292,
+    "timeDay": 268,
+    "timeWeek": 269,
+    "timeMonth": 294,
     "timeYear": 354,
     "dailyMinutesDown": {
       "2026-08-07": 65,
@@ -813,7 +813,7 @@
       "2026-10-23": 233,
       "2026-11-14": 215,
       "2026-12-13": 570,
-      "2026-12-18": 60
+      "2026-12-18": 322
     }
   },
   {
@@ -821,16 +821,16 @@
     "url": "https://ponponforever.net/bennyradio",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "benny-radio",
-    "status": "down",
-    "uptime": "98.57%",
-    "uptimeDay": "96.16%",
-    "uptimeWeek": "93.84%",
-    "uptimeMonth": "98.58%",
-    "uptimeYear": "97.26%",
+    "status": "up",
+    "uptime": "98.55%",
+    "uptimeDay": "77.99%",
+    "uptimeWeek": "91.25%",
+    "uptimeMonth": "97.99%",
+    "uptimeYear": "97.21%",
     "time": 292,
-    "timeDay": 289,
-    "timeWeek": 271,
-    "timeMonth": 320,
+    "timeDay": 316,
+    "timeWeek": 279,
+    "timeMonth": 321,
     "timeYear": 308,
     "dailyMinutesDown": {
       "2026-08-07": 59,
@@ -884,7 +884,7 @@
       "2026-10-23": 229,
       "2026-11-14": 210,
       "2026-12-13": 565,
-      "2026-12-18": 55
+      "2026-12-18": 317
     }
   },
   {
@@ -892,16 +892,16 @@
     "url": "https://ponponforever.net/kitchen",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "ponpon-kitchen",
-    "status": "down",
-    "uptime": "98.32%",
-    "uptimeDay": "96.49%",
-    "uptimeWeek": "93.94%",
-    "uptimeMonth": "98.61%",
-    "uptimeYear": "96.78%",
-    "time": 553,
-    "timeDay": 1055,
-    "timeWeek": 790,
-    "timeMonth": 809,
+    "status": "up",
+    "uptime": "98.30%",
+    "uptimeDay": "78.32%",
+    "uptimeWeek": "91.34%",
+    "uptimeMonth": "98.01%",
+    "uptimeYear": "96.73%",
+    "time": 554,
+    "timeDay": 1014,
+    "timeWeek": 810,
+    "timeMonth": 814,
     "timeYear": 573,
     "dailyMinutesDown": {
       "2026-08-06": 204,
@@ -955,7 +955,7 @@
       "2026-10-23": 224,
       "2026-11-14": 205,
       "2026-12-13": 560,
-      "2026-12-18": 51
+      "2026-12-18": 312
     }
   },
   {
@@ -963,16 +963,16 @@
     "url": "https://ponponforever.net/main",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "ponpon-forever-main",
-    "status": "down",
-    "uptime": "98.41%",
-    "uptimeDay": "96.82%",
-    "uptimeWeek": "94.03%",
-    "uptimeMonth": "98.63%",
-    "uptimeYear": "96.95%",
-    "time": 209,
-    "timeDay": 242,
-    "timeWeek": 249,
-    "timeMonth": 308,
+    "status": "up",
+    "uptime": "98.39%",
+    "uptimeDay": "78.66%",
+    "uptimeWeek": "91.44%",
+    "uptimeMonth": "98.03%",
+    "uptimeYear": "96.90%",
+    "time": 210,
+    "timeDay": 304,
+    "timeWeek": 262,
+    "timeMonth": 309,
     "timeYear": 219,
     "dailyMinutesDown": {
       "2026-08-08": 463,
@@ -1024,7 +1024,7 @@
       "2026-10-23": 219,
       "2026-11-14": 200,
       "2026-12-13": 556,
-      "2026-12-18": 46
+      "2026-12-18": 307
     }
   },
   {
@@ -1032,17 +1032,17 @@
     "url": "https://ponponforever.net/cfcchc/",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "choir-communications-guest",
-    "status": "down",
-    "uptime": "98.40%",
-    "uptimeDay": "97.15%",
-    "uptimeWeek": "94.13%",
-    "uptimeMonth": "98.65%",
-    "uptimeYear": "96.92%",
+    "status": "up",
+    "uptime": "98.37%",
+    "uptimeDay": "78.99%",
+    "uptimeWeek": "91.54%",
+    "uptimeMonth": "98.05%",
+    "uptimeYear": "96.87%",
     "time": 145,
-    "timeDay": 139,
-    "timeWeek": 115,
-    "timeMonth": 133,
-    "timeYear": 152,
+    "timeDay": 156,
+    "timeWeek": 121,
+    "timeMonth": 134,
+    "timeYear": 153,
     "dailyMinutesDown": {
       "2026-08-07": 50,
       "2026-08-08": 440,
@@ -1094,7 +1094,7 @@
       "2026-10-23": 214,
       "2026-11-14": 196,
       "2026-12-13": 551,
-      "2026-12-18": 41
+      "2026-12-18": 302
     }
   },
   {
@@ -1102,16 +1102,16 @@
     "url": "https://ponponforever.net/cfcchc/",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "choir-communications-password",
-    "status": "down",
-    "uptime": "98.43%",
-    "uptimeDay": "97.48%",
-    "uptimeWeek": "94.22%",
-    "uptimeMonth": "98.67%",
-    "uptimeYear": "96.99%",
+    "status": "up",
+    "uptime": "98.40%",
+    "uptimeDay": "79.33%",
+    "uptimeWeek": "91.63%",
+    "uptimeMonth": "98.07%",
+    "uptimeYear": "96.94%",
     "time": 110,
-    "timeDay": 139,
-    "timeWeek": 118,
-    "timeMonth": 142,
+    "timeDay": 155,
+    "timeWeek": 124,
+    "timeMonth": 143,
     "timeYear": 115,
     "dailyMinutesDown": {
       "2026-08-07": 50,
@@ -1165,7 +1165,7 @@
       "2026-11-10": 314,
       "2026-11-14": 191,
       "2026-12-13": 546,
-      "2026-12-18": 36
+      "2026-12-18": 298
     }
   },
   {
@@ -1173,16 +1173,16 @@
     "url": "https://ponponforever.net/forum",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "san-francisco-forum",
-    "status": "down",
-    "uptime": "98.44%",
-    "uptimeDay": "97.81%",
-    "uptimeWeek": "94.32%",
-    "uptimeMonth": "98.69%",
-    "uptimeYear": "97.01%",
+    "status": "up",
+    "uptime": "98.42%",
+    "uptimeDay": "79.67%",
+    "uptimeWeek": "91.73%",
+    "uptimeMonth": "98.10%",
+    "uptimeYear": "96.96%",
     "time": 382,
-    "timeDay": 404,
-    "timeWeek": 352,
-    "timeMonth": 402,
+    "timeDay": 428,
+    "timeWeek": 363,
+    "timeMonth": 404,
     "timeYear": 397,
     "dailyMinutesDown": {
       "2026-08-05": 33,
@@ -1237,7 +1237,7 @@
       "2026-10-23": 204,
       "2026-11-14": 186,
       "2026-12-13": 541,
-      "2026-12-18": 32
+      "2026-12-18": 293
     }
   },
   {
@@ -1245,16 +1245,16 @@
     "url": "https://ponponforever.net/travel",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "ponpon-and-benny-s-travel-log",
-    "status": "down",
-    "uptime": "98.54%",
-    "uptimeDay": "98.14%",
-    "uptimeWeek": "94.41%",
-    "uptimeMonth": "98.71%",
-    "uptimeYear": "97.19%",
+    "status": "up",
+    "uptime": "98.51%",
+    "uptimeDay": "80.00%",
+    "uptimeWeek": "91.82%",
+    "uptimeMonth": "98.12%",
+    "uptimeYear": "97.14%",
     "time": 215,
-    "timeDay": 219,
-    "timeWeek": 219,
-    "timeMonth": 272,
+    "timeDay": 273,
+    "timeWeek": 231,
+    "timeMonth": 274,
     "timeYear": 225,
     "dailyMinutesDown": {
       "2026-08-06": 180,
@@ -1308,7 +1308,7 @@
       "2026-10-23": 200,
       "2026-11-14": 181,
       "2026-12-13": 536,
-      "2026-12-18": 27
+      "2026-12-18": 288
     }
   },
   {
@@ -1316,16 +1316,16 @@
     "url": "https://ponponforever.net/samples/youngcom",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "young-company-the-art-of-glass",
-    "status": "down",
-    "uptime": "98.63%",
-    "uptimeDay": "98.47%",
-    "uptimeWeek": "94.51%",
-    "uptimeMonth": "98.74%",
-    "uptimeYear": "97.37%",
+    "status": "up",
+    "uptime": "98.60%",
+    "uptimeDay": "80.34%",
+    "uptimeWeek": "91.92%",
+    "uptimeMonth": "98.14%",
+    "uptimeYear": "97.32%",
     "time": 248,
-    "timeDay": 276,
-    "timeWeek": 223,
-    "timeMonth": 266,
+    "timeDay": 293,
+    "timeWeek": 229,
+    "timeMonth": 267,
     "timeYear": 263,
     "dailyMinutesDown": {
       "2026-08-07": 49,
@@ -1378,7 +1378,7 @@
       "2026-10-23": 195,
       "2026-11-14": 176,
       "2026-12-13": 531,
-      "2026-12-18": 22
+      "2026-12-18": 283
     }
   },
   {
@@ -1386,16 +1386,16 @@
     "url": "https://ponponforever.net/3cats",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "signature-combo-original",
-    "status": "down",
-    "uptime": "98.65%",
-    "uptimeDay": "98.80%",
-    "uptimeWeek": "94.60%",
-    "uptimeMonth": "98.76%",
-    "uptimeYear": "97.41%",
-    "time": 226,
-    "timeDay": 274,
-    "timeWeek": 234,
-    "timeMonth": 274,
+    "status": "up",
+    "uptime": "98.63%",
+    "uptimeDay": "80.67%",
+    "uptimeWeek": "92.02%",
+    "uptimeMonth": "98.16%",
+    "uptimeYear": "97.36%",
+    "time": 227,
+    "timeDay": 306,
+    "timeWeek": 246,
+    "timeMonth": 276,
     "timeYear": 238,
     "dailyMinutesDown": {
       "2026-08-06": 170,
@@ -1449,7 +1449,7 @@
       "2026-10-23": 190,
       "2026-11-14": 171,
       "2026-12-13": 527,
-      "2026-12-18": 17
+      "2026-12-18": 278
     }
   },
   {
@@ -1457,16 +1457,16 @@
     "url": "https://ponponforever.net/family",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "ponpon-family",
-    "status": "down",
-    "uptime": "97.87%",
-    "uptimeDay": "99.13%",
-    "uptimeWeek": "94.70%",
-    "uptimeMonth": "98.78%",
-    "uptimeYear": "95.91%",
+    "status": "up",
+    "uptime": "97.84%",
+    "uptimeDay": "81.01%",
+    "uptimeWeek": "92.11%",
+    "uptimeMonth": "98.18%",
+    "uptimeYear": "95.86%",
     "time": 226,
-    "timeDay": 265,
-    "timeWeek": 222,
-    "timeMonth": 264,
+    "timeDay": 310,
+    "timeWeek": 237,
+    "timeMonth": 267,
     "timeYear": 237,
     "dailyMinutesDown": {
       "2026-06-04": 1036,
@@ -1551,7 +1551,7 @@
       "2026-10-23": 185,
       "2026-11-14": 167,
       "2026-12-13": 522,
-      "2026-12-18": 13
+      "2026-12-18": 273
     }
   },
   {
@@ -1559,17 +1559,17 @@
     "url": "https://ponponforever.net/cats",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "cats",
-    "status": "down",
-    "uptime": "97.79%",
-    "uptimeDay": "99.45%",
-    "uptimeWeek": "94.79%",
-    "uptimeMonth": "98.80%",
-    "uptimeYear": "95.76%",
+    "status": "up",
+    "uptime": "97.76%",
+    "uptimeDay": "81.34%",
+    "uptimeWeek": "92.21%",
+    "uptimeMonth": "98.21%",
+    "uptimeYear": "95.71%",
     "time": 225,
-    "timeDay": 286,
-    "timeWeek": 229,
-    "timeMonth": 279,
-    "timeYear": 236,
+    "timeDay": 360,
+    "timeWeek": 251,
+    "timeMonth": 284,
+    "timeYear": 237,
     "dailyMinutesDown": {
       "2026-05-28": 101,
       "2026-05-30": 1034,
@@ -1655,7 +1655,7 @@
       "2026-10-23": 180,
       "2026-11-14": 162,
       "2026-12-13": 517,
-      "2026-12-18": 8
+      "2026-12-18": 269
     }
   },
   {
@@ -1663,16 +1663,16 @@
     "url": "https://ponponforever.net/samples/youngcom",
     "icon": "https://icons.duckduckgo.com/ip3/ponponforever.net.ico",
     "slug": "young-company-the-art-of-glass",
-    "status": "down",
-    "uptime": "98.63%",
-    "uptimeDay": "98.43%",
-    "uptimeWeek": "94.50%",
-    "uptimeMonth": "98.74%",
-    "uptimeYear": "97.37%",
+    "status": "up",
+    "uptime": "98.60%",
+    "uptimeDay": "80.34%",
+    "uptimeWeek": "91.92%",
+    "uptimeMonth": "98.14%",
+    "uptimeYear": "97.32%",
     "time": 248,
-    "timeDay": 276,
-    "timeWeek": 223,
-    "timeMonth": 266,
+    "timeDay": 293,
+    "timeWeek": 229,
+    "timeMonth": 267,
     "timeYear": 263,
     "dailyMinutesDown": {
       "2026-08-07": 49,
@@ -1725,7 +1725,7 @@
       "2026-10-23": 195,
       "2026-11-14": 176,
       "2026-12-13": 531,
-      "2026-12-18": 23
+      "2026-12-18": 283
     }
   }
 ]
